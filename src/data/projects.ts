@@ -1,9 +1,3 @@
-export interface VerifiedMetric {
-  label: string;
-  value: string;
-  source: string;
-}
-
 export type PrimaryCategory = "product" | "ai" | "analytics";
 
 export interface CaseStudy {
@@ -27,7 +21,6 @@ export interface CaseStudy {
   poster: string;
   liveUrl?: string;
   repoUrl?: string;
-  verifiedMetrics?: VerifiedMetric[];
   year: string;
   featured?: boolean;
   // Executive 3-Pillar summary fields
@@ -40,101 +33,19 @@ export interface CaseStudy {
   impactBullets?: string[];
 }
 
-export interface RolePerspective {
-  id: "pm" | "analytics" | "ai";
-  label: string;
-  badge: string;
-  headline: string;
-  description: string;
-  highlights: string[];
-  recommendedSlugs: string[];
-}
-
 export const PROFILE = {
   name: "Bilal Choudhary",
-  eyebrow: "Technical Product Manager · AI & Data Systems",
-  headline: "Turning complex data and ambiguous problems into high-impact products.",
+  eyebrow: "APM, Product & Growth · AI & Analytics",
+  headline: "Bridging users, business, and technology from 0-to-1 discovery to working products.",
   subheadline:
-    "Product builder with computer science depth in AI & Machine Learning. Experienced in 0-to-1 product discovery, SQL telemetry, and production AI execution to ship products that matter.",
+    "CS (AI & ML) graduate experienced in taking 0-to-1 ideas from user discovery to working products by prototyping fast with AI and iterating with analytics across FinTech and product strategy.",
   location: "Based in India",
-  availability: "Available for Technical PM, AI Product & Analytics Roles",
+  availability: "Targeting APM, Product & Founder's Office / Growth Roles",
   email: "bilal3512@gmail.com",
   linkedin: "https://www.linkedin.com/in/bilal2012/",
   github: "https://github.com/Bilal-03",
   resume: "/Resume.pdf",
 };
-
-export const IMPACT_METRICS = [
-  {
-    value: "0-to-1",
-    label: "Marketplace Built",
-    detail: "Handovr: 16-point verified transaction flow, escrow payments & 40+ discovery interviews",
-    badge: "Product Discovery & 0-to-1",
-  },
-  {
-    value: "+38%",
-    label: "Conversion Readiness",
-    detail: "Buyer readiness uplift & 28% drop-off reduction via guided verification",
-    badge: "Conversion Optimization",
-  },
-  {
-    value: "30,336",
-    label: "Listings Modeled",
-    detail: "Zomato dining & delivery dataset analyzed with composite Market Opportunity Index",
-    badge: "Marketplace Analytics",
-  },
-  {
-    value: "94%+",
-    label: "Field Extraction Accuracy",
-    detail: "AP invoice OCR extraction pipeline with human-in-the-loop review queue",
-    badge: "Applied AI Automation",
-  },
-];
-
-export const ROLE_PERSPECTIVES: RolePerspective[] = [
-  {
-    id: "pm",
-    label: "Product Manager",
-    badge: "0-to-1 Product & Growth",
-    headline: "Framing user problems, driving product discovery, and shipping high-leverage solutions.",
-    description:
-      "I bridge customer pain points, marketplace dynamics, and technical execution — from initial user journey mapping and PRDs to trust mechanisms, verification flows, and metric-driven iteration.",
-    highlights: [
-      "0-to-1 verified marketplace product architect (Handovr)",
-      "Outcome-oriented PRDs, user journey mapping & wireframing",
-      "Feature prioritization (RICE/Kano) & unit economics modeling",
-    ],
-    recommendedSlugs: ["handovr", "bizguide-ai", "netflix-strategy", "karobarkit"],
-  },
-  {
-    id: "analytics",
-    label: "Data & Strategy Analyst",
-    badge: "Marketplace & Decision Analytics",
-    headline: "Uncovering growth white spaces and translating empirical data into executive strategy.",
-    description:
-      "I turn multi-thousand row datasets into actionable SQL suites, composite opportunity indices, cohort retention models, and executive strategy memos that de-risk business bets.",
-    highlights: [
-      "30,336 venue dataset modeled with composite Market Opportunity Index",
-      "Production SQL suites (CTEs, Window Functions, Partitions, NTILEs)",
-      "Cohort economics & feature flywheel ROI quantification",
-    ],
-    recommendedSlugs: ["zomato-restaurant-intelligence", "dinescope-marketplace-intelligence", "ai-business-analytics-studio"],
-  },
-  {
-    id: "ai",
-    label: "Applied AI Builder",
-    badge: "Applied AI & Technical Prototyping",
-    headline: "Architecting document intelligence, RAG workflows, and predictive ML engines.",
-    description:
-      "With a B.Tech in CS (AI & Machine Learning), I build and deploy production-grade LLM applications, document extraction pipelines, and interactive predictive simulators.",
-    highlights: [
-      "Governed product analytics copilot & SQLGlot AST validation (ProductLens)",
-      "Multi-agent RAG & compliance guidance workspace (BizGuide AI)",
-      "Document OCR & AP invoice extraction pipelines (Techpanion)",
-    ],
-    recommendedSlugs: ["productlens", "bizguide-ai", "invoice-intelligence"],
-  },
-];
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
@@ -171,16 +82,16 @@ export const CASE_STUDIES: CaseStudy[] = [
       "A standardized doorstep inspection checklist drastically cuts return and dispute rates.",
     ],
     decisions: [
-      "Structured a 16-point hardware inspection workflow covering IMEI, battery health, display, and biometric sensors.",
-      "Designed an escrow-oriented payment journey holding funds securely until buyer verification.",
+      "Structured a 16-point hardware verification flow covering IMEI, battery health, display, and biometric sensors.",
+      "Designed an escrow-protected Razorpay payment journey holding funds securely until buyer verification.",
       "Developed a doorstep handover coordination flow minimizing coordination drop-offs.",
       "Prioritized MVP launch across high-density Delhi NCR corridors based on 40+ user interviews.",
     ],
     flow: [
       "Listing creation with automated IMEI check and suggested market pricing",
-      "Buyer discovery with verified condition badges and transparent wear-and-tear logs",
-      "Order commitment with funds held securely in escrow",
-      "Doorstep 16-point physical check and instant digital sign-off",
+      "Buyer discovery with verified condition badges and transparent condition logs",
+      "Order commitment with funds held securely in Razorpay escrow",
+      "Doorstep 16-point physical verification and instant digital sign-off",
       "Instant seller escrow release upon buyer validation",
     ],
     measurementPlan: [
@@ -532,56 +443,56 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: "finassist",
     title: "FinAssist",
-    category: "FinTech Platform · Market Telemetry · Python",
+    category: "Personal Finance & Market Intelligence · Product Builder",
     primaryCategory: "ai",
-    categoryLabel: "Financial Intelligence",
-    tags: ["Python", "Flask", "NSE Quotes", "Parallel RSS", "JavaScript"],
+    categoryLabel: "Personal Finance & Market Intelligence",
+    tags: ["Product Builder", "FinTech", "Python", "Flask", "NSE Quotes", "Parallel RSS"],
     summary:
-      "Virtual financial intelligence platform integrating 15+ utilities with live NSE quotes, mutual fund NAV search, and parallel RSS market telemetry.",
+      "Unified personal finance and market intelligence workspace consolidating 15+ financial utilities with live NSE quotes, a novice-friendly glossary onboarding layer, and parallel RSS telemetry.",
     executiveProblem:
-      "Retail investors face fragmented financial tools, slow API retrieval times, and delayed market news when evaluating investment decisions.",
+      "Retail investors and beginners face workflow fragmentation across disconnected tools, slow market lookups, and jargon-heavy interfaces.",
     executiveSolution:
-      "Built a lightweight Python and Flask financial intelligence dashboard integrating 15+ calculators with live NSE quotes and parallel asynchronous RSS news aggregation.",
+      "Consolidated 15+ financial utilities (SIP, EMI, FD, CAGR, mutual fund NAV search, equity/commodity trackers) with a novice-friendly glossary onboarding layer and cached market endpoints.",
     keyMetricHighlight: {
-      value: "15+ Tools",
-      label: "Integrated Financial Utilities",
+      value: ">60%",
+      label: "Dashboard Load Time Reduction",
     },
     impactBullets: [
-      "Used Python, Flask, and REST APIs to build a virtual financial intelligence platform integrating 15+ utilities with live NSE quotes and mutual fund NAV analytics with sub-second retrieval.",
-      "Developed a multi-source financial news aggregator using parallel asynchronous RSS fetching, consolidating live market telemetry across commodities, currencies, and equities.",
-      "Integrated SIP, EMI, FD, and Zakat calculators into an accessible, responsive dashboard.",
+      "Identified workflow fragmentation among retail investors and beginners; consolidated 15+ financial utilities (SIP, EMI, FD, CAGR, mutual fund NAV search, and equity/commodity trackers) into one unified workspace.",
+      "Designed a novice-friendly onboarding layer pairing a plain-language financial glossary with live NSE quotes, currency conversion, and gold/silver pricing to lower decision friction for first-time investors.",
+      "Prioritized sub-second quote lookup via cached market endpoints and parallel asynchronous RSS ingestion across 5+ publications, cutting dashboard load time by >60%.",
     ],
     problem:
-      "Individual investors in India juggle multiple platforms for market telemetry: one for stock quotes, another for mutual fund NAVs, separate tools for financial calculations, and fragmented news feeds.",
+      "Retail investors and beginners switch across disconnected tools for market telemetry: one for stock quotes, another for mutual fund NAVs, separate calculators for SIP/EMI/FD/CAGR, and fragmented news feeds.",
     users:
-      "Retail investors, finance students, and personal finance planners managing Indian equity and mutual fund portfolios.",
+      "Retail investors, first-time market participants, and personal finance planners managing Indian equity, commodity, and mutual fund portfolios.",
     goal:
-      "Consolidate live market quotes, mutual fund analytics, multi-category financial calculators, and multi-source financial news into a single, zero-friction dashboard.",
+      "Consolidate 15+ financial utilities, live market quotes, plain-language onboarding, and multi-source financial news into one unified workspace with sub-second lookups.",
     assumptions: [
-      "Sub-second data retrieval for stock quotes and NAVs is essential for daily active usage.",
-      "Parallel fetching of RSS feeds reduces dashboard load times by >60% compared to sequential requests.",
-      "Combining calculators directly alongside live market data drives higher decision confidence.",
+      "Sub-second quote lookup via cached market endpoints is essential for daily active usage.",
+      "Parallel asynchronous RSS ingestion across 5+ publications cuts dashboard load times by >60% compared to sequential fetching.",
+      "Pairing a plain-language financial glossary with live NSE quotes lowers decision friction for first-time investors.",
     ],
     decisions: [
-      "Built asynchronous RSS ingestion pipeline to fetch news from 5+ major financial publications concurrently.",
-      "Integrated live NSE quote endpoints with in-memory caching to balance freshness with API limits.",
-      "Developed 15+ financial calculators (SIP, EMI, FD, CAGR, Zakat) with interactive visualization.",
-      "Kept backend architecture lightweight using Flask and clean REST endpoints.",
+      "Consolidated 15+ financial utilities (SIP, EMI, FD, CAGR, mutual fund NAV search, and equity/commodity trackers) into one unified workspace.",
+      "Designed a novice-friendly onboarding layer pairing a plain-language financial glossary with live NSE quotes, currency conversion, and gold/silver pricing.",
+      "Built parallel asynchronous RSS ingestion across 5+ publications alongside cached market endpoints for sub-second quote lookups.",
+      "Kept backend architecture lightweight using Python, Flask, and clean REST endpoints.",
     ],
     flow: [
-      "User opens dashboard to view consolidated live market tickers (NSE, commodities, forex)",
-      "Queries specific stock quote or mutual fund NAV with instant auto-complete",
-      "Runs investment projection or loan amortization through integrated calculators",
-      "Reviews parallel-aggregated financial news filtered by market sector",
+      "First-time or retail investor opens unified workspace with plain-language glossary and live NSE, currency, and gold/silver tickers",
+      "Queries specific stock quote or mutual fund NAV via cached sub-second lookup",
+      "Runs SIP, EMI, FD, or CAGR projections across 15+ integrated financial utilities",
+      "Reviews parallel-aggregated financial news across 5+ publications",
     ],
     measurementPlan: [
-      "Dashboard load time (<1.5s target with cached feeds)",
-      "API response latency for live quote lookups (sub-second achieved)",
-      "Daily active session duration and calculator utilization rates",
+      "Dashboard load time (>60% reduction achieved)",
+      "API response latency for cached live quote lookups (sub-second achieved)",
+      "Onboarding glossary engagement and utility completion rates",
     ],
     solution:
-      "A consolidated financial dashboard built with Python, Flask, and JavaScript providing unified market data, portfolio calculations, and news telemetry.",
-    technicalNotes: ["Python", "Flask", "JavaScript", "REST APIs", "RSS Aggregation", "HTML/CSS"],
+      "A unified personal finance and market intelligence workspace built with Python, Flask, and JavaScript pairing 15+ calculators, a novice-friendly glossary, live NSE/commodity pricing, and parallel RSS news.",
+    technicalNotes: ["Python", "Flask", "JavaScript", "REST APIs", "Parallel RSS", "Cached Endpoints"],
     improvements: [
       "Add user authentication and personalized portfolio tracking with P&L calculations.",
       "Integrate automated technical analysis indicators (RSI, MACD) on historical price charts.",
@@ -589,7 +500,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     poster: "/project-previews/finassist-home.png",
     liveUrl: "https://finassist-demo.vercel.app",
     repoUrl: "https://github.com/Bilal-03/FinAssist",
-    year: "2025",
+    year: "2026",
   },
   {
     slug: "dinescope-marketplace-intelligence",
@@ -782,48 +693,18 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
 ];
 
-export const FEATURED_SLUGS = [
-  "handovr",
-  "bizguide-ai",
-  "netflix-strategy",
-  "productlens",
-  "karobarkit",
-  "zomato-restaurant-intelligence",
-] as const;
-
-export const FEATURED_PROJECTS = FEATURED_SLUGS.map((slug) =>
-  CASE_STUDIES.find((project) => project.slug === slug)
-).filter((project): project is CaseStudy => Boolean(project));
-
-const PROJECT_DISPLAY_ORDER = [
-  "handovr",
-  "bizguide-ai",
-  "netflix-strategy",
-  "productlens",
-  "karobarkit",
-  "zomato-restaurant-intelligence",
-  "finassist",
-  "dinescope-marketplace-intelligence",
-  "ai-business-analytics-studio",
-  "crm-pro",
-  "invoice-intelligence",
-] as const;
-
-export const PROJECTS = PROJECT_DISPLAY_ORDER.map((slug) =>
-  CASE_STUDIES.find((project) => project.slug === slug)
-).filter((project): project is CaseStudy => Boolean(project));
-
 export const EXPERIENCE = [
   {
-    title: "Founder / Product Lead",
+    title: "Founder & Product Lead",
     company: "Handovr",
     badge: "0-to-1 Marketplace · Product & Operations",
     location: "Delhi NCR, India",
-    period: "Jan 2026 – Present",
+    period: "Feb 2026 – Present",
     current: true,
     bullets: [
-      "Led 0-to-1 discovery through 40+ user interviews across Delhi NCR to define product roadmaps, PRDs, and a 16-point hardware verification and escrow flow, raising buyer conversion readiness by 38% and cutting negotiation drop-offs by 28%.",
-      "Instrumented end-to-end funnel telemetry to diagnose doorstep handover bottlenecks, streamlining marketplace fulfillment workflows to reduce transaction cycle turnaround time by 40%.",
+      "Conducted 40+ user discovery interviews across Delhi NCR to diagnose buyer distrust, condition opacity, and scam risk in pre-owned smartphone transactions, shaping the 0-to-1 product roadmap and PRDs.",
+      "Designed a 16-point hardware verification flow, transparent condition logs, and escrow-protected Razorpay payment journey—raising buyer conversion readiness by 38% and reducing negotiation drop-offs by 28%.",
+      "Instrumented end-to-end funnel telemetry to pinpoint doorstep handover bottlenecks, streamlining fulfillment coordination to reduce transaction cycle turnaround time by 40%.",
     ],
   },
   {
@@ -834,8 +715,9 @@ export const EXPERIENCE = [
     period: "June 2024 – July 2024",
     current: false,
     bullets: [
-      "Mapped accounts payable workflows to design automated OCR extraction pipelines with human review queues, eliminating manual inspection overhead by 65%.",
-      "Integrated confidence scoring thresholds and duplicate detection heuristics, helping finance teams prioritize edge cases and speeding up invoice processing by 35%.",
+      "Mapped end-to-end accounts payable workflows to design an automated invoice extraction pipeline with human-in-the-loop review queues, eliminating 65% of manual inspection overhead.",
+      "Defined confidence-scoring thresholds, validation rules, and duplicate-detection heuristics achieving 94%+ field extraction accuracy, enabling finance teams to prioritize edge cases and accelerate invoice processing by 35%.",
+      "Scoped vendor onboarding, purchase-order matching, and risk-check extensions to standardize unstructured vendor documents while preserving audit controls.",
     ],
   },
   {
@@ -846,66 +728,72 @@ export const EXPERIENCE = [
     period: "Aug 2023 – Dec 2023",
     current: false,
     bullets: [
-      "Translated sales requirements into a modular CRM specification with Kanban pipelines and dashboards, increasing lead tracking visibility by 45%.",
-      "Automated task triggers and stage transition rules in React and PostgreSQL, reducing sales follow-up slippage and boosting SLA adherence by 30%.",
+      "Translated B2B sales workflows into modular CRM product specifications covering lead tracking, Kanban pipelines, quotations, and payment tracking, increasing pipeline visibility by 45%.",
+      "Designed activity dashboards and automated stage-transition reminder rules, reducing sales follow-up slippage and boosting team SLA adherence by 30%.",
     ],
   },
 ];
 
 export const SKILLS = [
   {
-    title: "Product Management",
-    tagline: "Product Strategy, PRDs, Discovery & 0-to-1 Execution",
+    title: "Product & Discovery",
+    tagline: "0-to-1 Product Execution, Specs & User Discovery",
+    items: [
+      "PRDs & Specs",
+      "User Discovery (40+ Interviews)",
+      "User Flows",
+      "Roadmapping",
+      "Prioritization (RICE / Kano)",
+      "0-to-1 Launch",
+      "Agile",
+    ],
+  },
+  {
+    title: "Growth & Retention",
+    tagline: "Activation, Funnel Optimization & GTM Execution",
+    items: [
+      "Funnel Optimization",
+      "Activation & Onboarding",
+      "A/B Testing",
+      "Retention Loops",
+      "GTM Execution",
+      "Churn Analysis",
+    ],
+  },
+  {
+    title: "Strategy & Business",
+    tagline: "Market Sizing, Unit Economics & Monetization",
     items: [
       "Product Strategy",
-      "PRDs & Specifications",
-      "User Discovery (40+ Interviews)",
-      "Wireframing & Journey Mapping",
-      "Prioritization (RICE / Kano)",
-      "0-to-1 Marketplace Launch",
+      "Market Sizing",
+      "Competitive Analysis",
       "Unit Economics",
-      "Agile / Scrum Execution",
+      "Pricing & Monetization",
+      "OKRs",
     ],
   },
   {
-    title: "Data & Analytics",
-    tagline: "SQL Telemetry, Cohort Retention & Experimentation",
+    title: "Analytics & Decision-Making",
+    tagline: "SQL Telemetry, KPI Trees & Root-Cause Diagnostics",
     items: [
-      "Advanced SQL (CTEs, Window Functions)",
-      "Cohort & Retention Analysis",
-      "Funnel Diagnostic & Drop-offs",
-      "KPI Trees & Metric Lineage",
-      "A/B Testing & Guardrail Metrics",
-      "Market Sizing & Opportunity Index",
-      "Business Intelligence (Pandas, Plotly)",
+      "SQL (CTEs, Window Functions)",
+      "Cohort Analysis",
+      "KPI Trees",
+      "Guardrail Metrics",
+      "Root-Cause Diagnostics",
     ],
   },
   {
-    title: "Applied AI & Systems",
-    tagline: "Multi-Agent RAG, Vector Search & LLM Orchestration",
+    title: "Tools & AI Fluency",
+    tagline: "Product Tooling, Analytics & AI/LLM Workflows",
     items: [
-      "Multi-Agent RAG Architectures",
-      "LangChain & Sub-Agent Routing",
-      "Vector Search (Pinecone)",
-      "Semantic Embeddings (Gemini)",
-      "LLM Orchestration (Llama 3.3, OpenAI)",
-      "AST Validation (SQLGlot)",
-      "Prompt Engineering & Guardrails",
-      "Document OCR (OpenCV, PaddleOCR)",
-    ],
-  },
-  {
-    title: "Technical Stack & Tools",
-    tagline: "Full-Stack Engineering, Data Pipelines & Cloud",
-    items: [
-      "Python (FastAPI, Flask, Streamlit)",
-      "React.js & Next.js 15 (React 19)",
-      "TypeScript & Modern JavaScript",
-      "PostgreSQL, Supabase & DuckDB",
-      "Tailwind CSS & Design Systems",
-      "REST APIs & Data Ingestion",
-      "Git, GitHub & Docker",
-      "Postman & Vercel Deployment",
+      "Excel / Sheets (Pivot Tables, XLOOKUP)",
+      "Notion",
+      "Jira",
+      "PostHog",
+      "Streamlit",
+      "Postman (APIs)",
+      "AI & LLM Workflows",
     ],
   },
 ];

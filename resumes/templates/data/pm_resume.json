@@ -1,0 +1,93 @@
+{
+  "name": "Bilal Choudhary",
+  "contact": [
+    { "label": "+91 9560090624", "url": null },
+    { "label": "bilal3512@gmail.com", "url": "mailto:bilal3512@gmail.com" },
+    { "label": "linkedin.com/in/bilal2012", "url": "https://linkedin.com/in/bilal2012" },
+    { "label": "github.com/Bilal-03", "url": "https://github.com/Bilal-03" },
+    { "label": "Portfolio", "url": "https://bilalchoudhary.in" }
+  ],
+  "summary": "CS (AI & ML) graduate bridging users, business, and technology—seeing tech as a tool to solve meaningful problems beyond code. Experienced in taking 0-to-1 ideas from user discovery to working products by prototyping fast with AI and iterating with analytics across FinTech and product strategy. Targeting APM, Product, or Founder's Office / Growth roles at fast-moving startups where curiosity, speed, and ownership matter.",
+  "skills": [
+    {
+      "category": "Product & Discovery",
+      "items": "PRDs & Specs, User Discovery, User Flows, Roadmapping, Prioritization (RICE / Kano), 0-to-1 Launch, Agile"
+    },
+    {
+      "category": "Growth & Retention",
+      "items": "Funnel Optimization, Activation & Onboarding, A/B Testing, Retention Loops, GTM Execution, Churn Analysis"
+    },
+    {
+      "category": "Strategy & Business",
+      "items": "Product Strategy, Market Sizing, Competitive Analysis, Unit Economics, Pricing & Monetization, OKRs"
+    },
+    {
+      "category": "Analytics & Decision-Making",
+      "items": "SQL (CTEs, Window Functions), Cohort Analysis, KPI Trees, Guardrail Metrics, Root-Cause Diagnostics"
+    },
+    {
+      "category": "Tools & AI Fluency",
+      "items": "Excel / Sheets (Pivot Tables, XLOOKUP), Notion, Jira, PostHog, Streamlit, Postman (APIs), AI & LLM Workflows"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Techpanion Solutions",
+      "location": "Remote",
+      "role": "AI and Automation Intern",
+      "period": "June 2024 – July 2024",
+      "achievements": [
+        "Mapped end-to-end accounts payable workflows to design an automated invoice extraction pipeline with human-in-the-loop review queues, eliminating 65% of manual inspection overhead.",
+        "Defined confidence-scoring thresholds, validation rules, and duplicate-detection heuristics achieving 94%+ field extraction accuracy, enabling finance teams to prioritize edge cases and accelerate invoice processing by 35%.",
+        "Scoped vendor onboarding, purchase-order matching, and risk-check extensions to standardize unstructured vendor documents while preserving audit controls."
+      ]
+    },
+    {
+      "company": "iCtrlBiz Consulting",
+      "location": "Noida, India",
+      "role": "Product and Business Systems Intern",
+      "period": "Aug 2023 – Dec 2023",
+      "achievements": [
+        "Translated B2B sales workflows into modular CRM product specifications covering lead tracking, Kanban pipelines, quotations, and payment tracking, increasing pipeline visibility by 45%.",
+        "Designed activity dashboards and automated stage-transition reminder rules, reducing sales follow-up slippage and boosting team SLA adherence by 30%."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Handovr",
+      "subtitle": "Founder & Product Lead · 0-to-1 Marketplace",
+      "links": [
+        { "label": "Live Site", "url": "https://handovr.in" }
+      ],
+      "period": "Feb 2026 – Present",
+      "achievements": [
+        "Conducted 40+ user discovery interviews across Delhi NCR to diagnose buyer distrust, condition opacity, and scam risk in pre-owned smartphone transactions, shaping the 0-to-1 product roadmap and PRDs.",
+        "Designed a 16-point hardware verification flow, transparent condition logs, and escrow-protected Razorpay payment journey—raising buyer conversion readiness by 38% and reducing negotiation drop-offs by 28%.",
+        "Instrumented end-to-end funnel telemetry to pinpoint doorstep handover bottlenecks, streamlining fulfillment coordination to reduce transaction cycle turnaround time by 40%."
+      ]
+    },
+    {
+      "name": "FinAssist",
+      "subtitle": "Product Builder · Personal Finance & Market Intelligence",
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/Bilal-03/FinAssist" },
+        { "label": "Live Demo", "url": "https://finassist-demo.vercel.app" }
+      ],
+      "period": "Feb 2026 – April 2026",
+      "achievements": [
+        "Identified workflow fragmentation among retail investors and beginners switching across disconnected tools; consolidated 15+ financial utilities (SIP, EMI, FD, CAGR, mutual fund NAV search, and equity/commodity trackers) into one unified workspace.",
+        "Designed a novice-friendly onboarding layer pairing a plain-language financial glossary with live NSE quotes, currency conversion, and gold/silver pricing to lower decision friction for first-time investors.",
+        "Prioritized sub-second quote lookup via cached market endpoints and parallel asynchronous RSS ingestion across 5+ publications, cutting dashboard load time by >60%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Vellore Institute of Technology",
+      "location": "Chennai, India",
+      "degree": "Bachelor of Technology in Computer Science and Engineering (AI and ML)",
+      "period": "Sep 2021 – July 2025"
+    }
+  ]
+}

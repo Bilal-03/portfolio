@@ -9,7 +9,7 @@ type CategoryFilter = "all" | "product" | "ai" | "analytics";
 const FILTERS: { id: CategoryFilter; label: string }[] = [
   { id: "all", label: "All" }, { id: "product", label: "Product" }, { id: "ai", label: "Applied AI" }, { id: "analytics", label: "Analytics" },
 ];
-const ORDER = ["handovr", "netflix-strategy", "productlens", "bizguide-ai", "karobarkit", "zomato-restaurant-intelligence", "finassist", "dinescope-marketplace-intelligence", "ai-business-analytics-studio", "crm-pro", "invoice-intelligence"];
+const ORDER = ["handovr", "finassist", "netflix-strategy", "productlens", "bizguide-ai", "karobarkit", "zomato-restaurant-intelligence", "dinescope-marketplace-intelligence", "ai-business-analytics-studio", "crm-pro", "invoice-intelligence"];
 
 export default function PortfolioTab() {
   const [filter, setFilter] = useState<CategoryFilter>("all");

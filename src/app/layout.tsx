@@ -20,30 +20,31 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Bilal Choudhary — Product Manager & AI Systems",
+  title: "Bilal Choudhary — Product, Growth & AI",
   description:
-    "Bilal Choudhary turns complex problems and empirical data into high-impact digital products through product strategy, analytics, and applied AI systems.",
+    "CS (AI & ML) graduate bridging users, business, and technology—taking 0-to-1 ideas from user discovery to working products across FinTech, marketplaces, and product strategy.",
   keywords: [
     "Bilal Choudhary",
+    "Associate Product Manager",
     "Product Manager",
+    "Founder's Office",
+    "Product Growth",
     "Product Analytics",
-    "Marketplace Intelligence",
     "Applied AI",
-    "Product Strategy",
-    "Growth & Operations",
+    "FinTech",
   ],
   authors: [{ name: "Bilal Choudhary" }],
   openGraph: {
-    title: "Bilal Choudhary — Product Manager & AI Systems",
+    title: "Bilal Choudhary — Product, Growth & AI",
     description:
-      "Turning user pain points, marketplace economics, and data into useful digital products.",
+      "Taking 0-to-1 ideas from user discovery to working products across FinTech, marketplaces, and product strategy.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bilal Choudhary — Product Manager & AI Systems",
+    title: "Bilal Choudhary — Product, Growth & AI",
     description:
-      "Turning user pain points, marketplace economics, and data into useful digital products.",
+      "Taking 0-to-1 ideas from user discovery to working products across FinTech, marketplaces, and product strategy.",
   },
 };
 

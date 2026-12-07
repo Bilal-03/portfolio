@@ -80,7 +80,7 @@ export default function Sidebar() {
           </h1>
 
           <div className="inline-block bg-[#2b2b2c] border border-[#383838] text-zinc-300 text-[11px] font-normal px-3 py-1 rounded-lg tracking-wide">
-            Product & AI Systems
+            APM · Product &amp; Growth
           </div>
         </div>
 
@@ -137,7 +137,7 @@ export default function Sidebar() {
             <div className="min-w-0 flex-1">
               <span className="text-[10px] uppercase tracking-wider text-zinc-400 block font-medium">Focus</span>
               <span className="text-zinc-200 truncate block font-normal" title={PROFILE.availability}>
-                Technical PM & AI
+                Product, Growth &amp; AI
               </span>
             </div>
           </li>

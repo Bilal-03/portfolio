@@ -5,13 +5,13 @@ import Link from "next/link";
 import { EDUCATION } from "@/data/projects";
 
 const SERVICES = [
-  { title: "0-to-1 Product Strategy", icon: "/vcard/icons/icon-design.svg", description: "Framing ambiguous user problems, conducting customer discovery interviews, and engineering verified marketplace flows from scratch." },
-  { title: "Applied AI & ML Systems", icon: "/vcard/icons/icon-dev.svg", description: "Architecting high-accuracy OCR pipelines, governed multi-agent workflows, and production LLM evaluations with human review." },
-  { title: "Product Analytics & SQL Telemetry", icon: "/vcard/icons/icon-photo.svg", description: "Replacing vanity metrics with decision-grade SQL models, opportunity indices, and funnel drop-off analytics." },
-  { title: "Full-Stack Prototyping", icon: "/vcard/icons/icon-app.svg", description: "Shipping type-safe web applications using Next.js, React, Python, PostgreSQL, and modern cloud primitives." },
+  { title: "0-to-1 Product & Discovery", icon: "/vcard/icons/icon-design.svg", description: "Taking 0-to-1 ideas from user discovery interviews and PRDs to verified workflows, roadmaps, and launch." },
+  { title: "Growth, Funnel & Onboarding", icon: "/vcard/icons/icon-photo.svg", description: "Optimizing activation, retention loops, A/B tests, and funnel telemetry to remove drop-offs and speed up turnaround." },
+  { title: "Product Strategy & Analytics", icon: "/vcard/icons/icon-app.svg", description: "Connecting unit economics, KPI trees, and SQL diagnostics across FinTech, marketplaces, and consumer products." },
+  { title: "Rapid AI & Product Prototyping", icon: "/vcard/icons/icon-dev.svg", description: "Prototyping fast with AI/LLM workflows, Python, Next.js, and APIs to turn ambiguous problems into working products." },
 ];
 
-const TECH_STACK = ["Next.js", "React 19", "TypeScript", "Python", "PostgreSQL", "Supabase", "FastAPI", "Pandas", "DuckDB", "Pinecone", "Tailwind CSS", "Docker"];
+const TECH_STACK = ["SQL", "PostHog", "Notion", "Jira", "Excel / Sheets", "Python", "Streamlit", "Postman", "Next.js", "React 19", "PostgreSQL", "AI / LLMs"];
 
 export default function AboutTab() {
   const education = EDUCATION[0];
@@ -19,8 +19,8 @@ export default function AboutTab() {
     <article className="vcard-article animate-vcard-fade">
       <header><h2 className="vcard-article-title">About Me</h2></header>
       <section className="vcard-about-text">
-        <p>I am a <strong>Technical Product Manager</strong> with a computer science foundation in <strong>AI &amp; Machine Learning</strong> from <strong>{education?.institution}</strong>. I connect customer pain points, data-driven unit economics, and production engineering reality.</p>
-        <p>My work turns ambiguous operational systems into useful products: from launching <strong>Handovr</strong>, a verified electronics marketplace with escrow mechanics, to building governed AI workflows and decision-grade analytics that teams can trust.</p>
+        <p>I am a <strong>CS (AI &amp; ML)</strong> graduate from <strong>{education?.institution}</strong> bridging users, business, and technology—seeing tech as a tool to solve meaningful problems beyond code.</p>
+        <p>Experienced in taking <strong>0-to-1 ideas</strong> from user discovery to working products by prototyping fast with AI and iterating with analytics across <strong>FinTech</strong>, marketplaces, and product strategy—targeting <strong>APM, Product, or Founder&apos;s Office / Growth</strong> roles.</p>
       </section>
       <section className="vcard-section">
         <h3 className="vcard-section-title">What I&apos;m Doing</h3>
