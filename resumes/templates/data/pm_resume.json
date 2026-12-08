@@ -5,7 +5,7 @@
     { "label": "bilal3512@gmail.com", "url": "mailto:bilal3512@gmail.com" },
     { "label": "linkedin.com/in/bilal2012", "url": "https://linkedin.com/in/bilal2012" },
     { "label": "github.com/Bilal-03", "url": "https://github.com/Bilal-03" },
-    { "label": "Portfolio", "url": "https://bilalchoudhary.in" }
+    { "label": "Portfolio", "url": "https://bilalchoudhary.vercel.app/" }
   ],
   "summary": "CS (AI & ML) graduate bridging users, business, and technology—seeing tech as a tool to solve meaningful problems beyond code. Experienced in taking 0-to-1 ideas from user discovery to working products by prototyping fast with AI and iterating with analytics across FinTech and product strategy. Targeting APM, Product, or Founder's Office / Growth roles at fast-moving startups where curiosity, speed, and ownership matter.",
   "skills": [
@@ -71,8 +71,8 @@
       "name": "FinAssist",
       "subtitle": "Product Builder · Personal Finance & Market Intelligence",
       "links": [
-        { "label": "GitHub", "url": "https://github.com/Bilal-03/FinAssist" },
-        { "label": "Live Demo", "url": "https://finassist-demo.vercel.app" }
+        { "label": "GitHub", "url": "https://github.com/Bilal-03/vfa" },
+        { "label": "Live Demo", "url": "https://vfa-9tbs.onrender.com/" }
       ],
       "period": "Feb 2026 – April 2026",
       "achievements": [

@@ -498,8 +498,8 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Integrate automated technical analysis indicators (RSI, MACD) on historical price charts.",
     ],
     poster: "/project-previews/finassist-home.png",
-    liveUrl: "https://finassist-demo.vercel.app",
-    repoUrl: "https://github.com/Bilal-03/FinAssist",
+    liveUrl: "https://vfa-9tbs.onrender.com/",
+    repoUrl: "https://github.com/Bilal-03/vfa",
     year: "2026",
   },
   {
